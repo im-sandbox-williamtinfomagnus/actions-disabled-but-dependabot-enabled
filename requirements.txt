@@ -1,0 +1,41 @@
+# Python dependencies with known vulnerabilities for testing purposes
+# These packages have intentionally outdated versions with security issues
+
+# Web framework with known vulnerabilities in older versions
+Django==2.1.0  # CVE-2019-6975, CVE-2019-3498, and others
+Flask==0.12.2  # Multiple vulnerabilities in older versions
+
+# HTTP library with security issues in older versions
+requests==2.9.0  # CVE-2018-18074 and others
+
+# Template engine with vulnerabilities
+Jinja2==2.8  # CVE-2019-10906
+
+# Serialization library with known issues
+PyYAML==3.12  # CVE-2017-18342
+
+# Cryptography library with vulnerabilities
+cryptography==1.5.0  # Multiple CVEs
+
+# Image processing library with security issues
+Pillow==4.0.0  # Multiple vulnerabilities
+
+# XML parsing with security issues
+lxml==3.7.0  # XXE vulnerabilities
+
+# SQL toolkit with potential issues
+SQLAlchemy==1.1.0  # Various security issues in older versions
+
+# Markdown processing with XSS vulnerabilities
+markdown==2.6.0  # CVE-2018-5773
+
+# URL parsing library with vulnerabilities
+urllib3==1.21.0  # Multiple security issues
+
+# HTTP server with security issues
+Werkzeug==0.11  # Multiple vulnerabilities
+
+# Additional packages with known issues
+paramiko==2.0.0  # SSH library with vulnerabilities
+beautifulsoup4==4.6.0  # HTML parser with potential issues
+numpy==1.13.0  # Array processing library
