@@ -27,7 +27,7 @@ lxml==3.7.0  # XXE vulnerabilities
 SQLAlchemy==1.1.0  # Various security issues in older versions
 
 # Markdown processing with XSS vulnerabilities
-markdown==2.6.0  # CVE-2018-5773
+markdown==3.0.1  # Still has some security concerns but Python 3.12 compatible
 
 # URL parsing library with vulnerabilities
 urllib3==1.21.0  # Multiple security issues
